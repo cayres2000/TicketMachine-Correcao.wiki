@@ -17,7 +17,7 @@ sua operação.
 <br>
 ![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/56272453/14a63a1c-fb99-4abb-9c4e-0df8d8e7001b)
 <br>
-![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/6141c049-14c8-4226-9dc7-c44e77b1a0fe)
+![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/56272453/459966e3-e00c-448b-8f85-422d7e850561)
 
 ## 1.3.2 CSU02 – Solicitar bilhete 
 ![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/986e1473-294b-4f78-a626-02426a632834)

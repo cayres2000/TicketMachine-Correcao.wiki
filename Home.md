@@ -13,7 +13,7 @@ sua operação.
 
 ## 1.3 Especificação dos Casos de Uso
 ## 1.3.1 CSU01 – Inserir dinheiro
-![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/1fc34a04-cfc6-4c40-aa79-1a1b1d50a5f2)
+![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/c09ea883-fef3-493a-a3d4-f71a58975355)
 <br>
 ![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/0b9f409c-7544-49a2-b1c8-e0464f05e881)
 <br>

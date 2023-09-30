@@ -15,7 +15,7 @@ sua operação.
 ## 1.3.1 CSU01 – Inserir dinheiro
 ![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/c09ea883-fef3-493a-a3d4-f71a58975355)
 <br>
-![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/0b9f409c-7544-49a2-b1c8-e0464f05e881)
+![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/56272453/14a63a1c-fb99-4abb-9c4e-0df8d8e7001b)
 <br>
 ![image](https://github.com/cayres2000/TicketMachine-Correcao/assets/91705066/6141c049-14c8-4226-9dc7-c44e77b1a0fe)
 
